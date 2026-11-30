@@ -6045,7 +6045,11 @@
 "pick_prob": 39.7,
 "edge": 5.5,
 "conf": 7,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "1-2",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "D2|2026-11-27|Heidenheim|Nurnberg",
@@ -6061,7 +6065,11 @@
 "pick_prob": 37.4,
 "edge": 6.1,
 "conf": 7,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "3-1",
+"result": "1",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "AUT|2026-11-27|Grazer AK|Altach",
@@ -6093,7 +6101,11 @@
 "pick_prob": 31.5,
 "edge": 4.1,
 "conf": 6,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "1-0",
+"result": "1",
+"win": true,
+"profit": 2.3
 },
 {
 "key": "E1|2026-11-27|Southampton|Middlesbrough",
@@ -6109,7 +6121,11 @@
 "pick_prob": 37.6,
 "edge": 11.8,
 "conf": 9,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "2-0",
+"result": "1",
+"win": true,
+"profit": 1.97
 },
 {
 "key": "P1|2026-11-27|Maritimo|Nacional",
@@ -6125,7 +6141,11 @@
 "pick_prob": 47.8,
 "edge": 2.2,
 "conf": 6,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "1-2",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "BRA|2026-11-27|Fluminense|Cruzeiro",
@@ -6221,7 +6241,11 @@
 "pick_prob": 38.8,
 "edge": 3.4,
 "conf": 6,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "2-1",
+"result": "1",
+"win": true,
+"profit": 1.66
 },
 {
 "key": "D2|2026-11-28|Holstein Kiel|Kaiserslautern",
@@ -6237,7 +6261,11 @@
 "pick_prob": 37.2,
 "edge": 3.7,
 "conf": 6,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "3-0",
+"result": "1",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "E1|2026-11-28|Lincoln|Wolves",
@@ -6253,7 +6281,11 @@
 "pick_prob": 25.6,
 "edge": 43.8,
 "conf": 10,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "0-0",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "ROU|2026-11-28|FC Voluntari|CFR Cluj",
@@ -6285,7 +6317,11 @@
 "pick_prob": 37.3,
 "edge": 6.2,
 "conf": 7,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "1-2",
+"result": "2",
+"win": true,
+"profit": 1.84
 },
 {
 "key": "EC|2026-11-28|Woking|Barrow",
@@ -6301,7 +6337,11 @@
 "pick_prob": 41.9,
 "edge": 6.0,
 "conf": 7,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "1-2",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "E3|2026-11-28|Exeter|Crawley Town",
@@ -6317,7 +6357,11 @@
 "pick_prob": 55.1,
 "edge": 1.3,
 "conf": 6,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "0-0",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "SP2|2026-11-28|Las Palmas|Andorra",
@@ -6333,7 +6377,11 @@
 "pick_prob": 47.7,
 "edge": 2.6,
 "conf": 6,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "4-1",
+"result": "1",
+"win": true,
+"profit": 1.15
 },
 {
 "key": "POL|2026-11-28|Widzew Lodz|Zaglebie",
@@ -6365,7 +6413,11 @@
 "pick_prob": 30.1,
 "edge": 23.2,
 "conf": 10,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "2-2",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "I2|2026-11-28|Carrarese|Juve Stabia",
@@ -6381,7 +6433,11 @@
 "pick_prob": 31.6,
 "edge": 8.6,
 "conf": 8,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "3-1",
+"result": "1",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "D1|2026-11-28|FC Koln|Elversberg",
@@ -6397,7 +6453,11 @@
 "pick_prob": 31.9,
 "edge": 9.1,
 "conf": 8,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "5-0",
+"result": "1",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "D1|2026-11-28|Mainz|Union Berlin",
@@ -6413,7 +6473,11 @@
 "pick_prob": 20.5,
 "edge": 17.0,
 "conf": 8,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "2-1",
+"result": "1",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "D1|2026-11-28|Paderborn|Schalke 04",
@@ -6429,7 +6493,11 @@
 "pick_prob": 40.9,
 "edge": 2.5,
 "conf": 6,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "8-1",
+"result": "1",
+"win": true,
+"profit": 1.51
 },
 {
 "key": "E2|2026-11-28|Leicester|Mansfield",
@@ -6445,7 +6513,11 @@
 "pick_prob": 24.6,
 "edge": 33.5,
 "conf": 10,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "1-0",
+"result": "1",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "E3|2026-11-28|Walsall|Northampton",
@@ -6461,7 +6533,11 @@
 "pick_prob": 48.8,
 "edge": 15.0,
 "conf": 10,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "3-0",
+"result": "1",
+"win": true,
+"profit": 1.36
 },
 {
 "key": "E1|2026-11-28|Millwall|Burnley",
@@ -6477,7 +6553,11 @@
 "pick_prob": 49.4,
 "edge": 4.3,
 "conf": 6,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "0-1",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "E2|2026-11-28|AFC Wimbledon|Barnsley",
@@ -6493,7 +6573,11 @@
 "pick_prob": 38.0,
 "edge": 3.2,
 "conf": 6,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "2-0",
+"result": "1",
+"win": true,
+"profit": 1.71
 },
 {
 "key": "E2|2026-11-28|Wycombe|Bradford",
@@ -6509,7 +6593,11 @@
 "pick_prob": 32.8,
 "edge": 1.6,
 "conf": 6,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "2-2",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "E3|2026-11-28|Colchester|York",
@@ -6525,7 +6613,11 @@
 "pick_prob": 45.9,
 "edge": 2.3,
 "conf": 6,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "2-1",
+"result": "1",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "SC0|2026-11-28|Aberdeen|Dundee",
@@ -6541,7 +6633,11 @@
 "pick_prob": 28.9,
 "edge": 7.6,
 "conf": 6,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "2-0",
+"result": "1",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "SP1|2026-11-28|Malaga|Ath Bilbao",
@@ -6557,7 +6653,11 @@
 "pick_prob": 26.8,
 "edge": 22.9,
 "conf": 10,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "3-4",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "SP2|2026-11-28|Eldense|Girona",
@@ -6573,7 +6673,11 @@
 "pick_prob": 47.2,
 "edge": 5.2,
 "conf": 7,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "3-2",
+"result": "1",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "USA|2026-11-28|Charlotte|Chicago Fire",
@@ -6605,7 +6709,11 @@
 "pick_prob": 44.5,
 "edge": 13.2,
 "conf": 9,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "1-2",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "G1|2026-11-28|Kifisia|Kalamata",
@@ -6621,7 +6729,11 @@
 "pick_prob": 27.4,
 "edge": 9.0,
 "conf": 7,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "2-2",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "I2|2026-11-28|Palermo|Benevento",
@@ -6637,7 +6749,11 @@
 "pick_prob": 55.8,
 "edge": 2.8,
 "conf": 6,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "3-0",
+"result": "1",
+"win": true,
+"profit": 0.84
 },
 {
 "key": "SWZ|2026-11-28|Servette|Lausanne",
@@ -6669,7 +6785,11 @@
 "pick_prob": 43.1,
 "edge": 12.4,
 "conf": 9,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "0-1",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "F1|2026-11-28|Le Havre|Strasbourg",
@@ -6685,7 +6805,11 @@
 "pick_prob": 47.3,
 "edge": 3.3,
 "conf": 6,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "1-3",
+"result": "2",
+"win": true,
+"profit": 1.18
 },
 {
 "key": "I1|2026-11-28|Inter|Genoa",
@@ -6701,7 +6825,11 @@
 "pick_prob": 77.1,
 "edge": 0.2,
 "conf": 6,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "4-0",
+"result": "1",
+"win": true,
+"profit": 0.3
 },
 {
 "key": "N1|2026-11-28|Cambuur|Sparta Rotterdam",
@@ -6717,7 +6845,11 @@
 "pick_prob": 49.2,
 "edge": 3.7,
 "conf": 6,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "2-2",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "ARG|2026-11-29|Instituto|River Plate",
@@ -6797,7 +6929,11 @@
 "pick_prob": 33.4,
 "edge": 1.5,
 "conf": 6,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "1-0",
+"result": "1",
+"win": true,
+"profit": 2.04
 },
 {
 "key": "DNK|2026-11-29|Randers FC|Horsens",
@@ -6877,7 +7013,11 @@
 "pick_prob": 36.3,
 "edge": 2.0,
 "conf": 6,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "0-2",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "SWE|2026-11-29|Degerfors|Orgryte",
@@ -6925,7 +7065,11 @@
 "pick_prob": 32.6,
 "edge": 16.5,
 "conf": 10,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "0-2",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "DNK|2026-11-29|FC Copenhagen|Midtjylland",
@@ -6957,7 +7101,11 @@
 "pick_prob": 31.7,
 "edge": 20.1,
 "conf": 10,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "1-0",
+"result": "1",
+"win": true,
+"profit": 2.79
 },
 {
 "key": "D1|2026-11-29|Dortmund|Leverkusen",
@@ -6973,7 +7121,11 @@
 "pick_prob": 48.8,
 "edge": 1.6,
 "conf": 6,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "1-2",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "BRA|2026-11-29|Coritiba|Flamengo RJ",
@@ -7005,7 +7157,11 @@
 "pick_prob": 45.1,
 "edge": 6.5,
 "conf": 7,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "1-3",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "BRA|2026-11-29|Internacional|Bragantino",
@@ -7067,7 +7223,7 @@
 "pick": "1",
 "pick_odds": 1.83,
 "pick_prob": 61.2,
-"edge": 11.9,
+"edge": 11.8,
 "conf": 9,
 "created": "2026-11-27T15:03+00:00"
 },
@@ -7083,7 +7239,7 @@
 "pick": "2",
 "pick_odds": 3.13,
 "pick_prob": 35.5,
-"edge": 11.5,
+"edge": 12.2,
 "conf": 9,
 "created": "2026-11-27T15:03+00:00"
 },
@@ -7099,7 +7255,7 @@
 "pick": "2",
 "pick_odds": 5.64,
 "pick_prob": 19.8,
-"edge": 12.5,
+"edge": 12.9,
 "conf": 7,
 "created": "2026-11-27T15:03+00:00"
 }
