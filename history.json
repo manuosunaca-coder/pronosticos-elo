@@ -6085,7 +6085,11 @@
 "pick_prob": 33.7,
 "edge": 5.4,
 "conf": 7,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "2-3",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "F1|2026-11-27|Brest|Paris FC",
@@ -6161,7 +6165,11 @@
 "pick_prob": 31.1,
 "edge": 7.3,
 "conf": 7,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "0-1",
+"result": "2",
+"win": true,
+"profit": 2.45
 },
 {
 "key": "USA|2026-11-28|Real Salt Lake|Vancouver Whitecaps",
@@ -6177,7 +6185,11 @@
 "pick_prob": 45.5,
 "edge": 5.5,
 "conf": 7,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "0-1",
+"result": "2",
+"win": true,
+"profit": 1.32
 },
 {
 "key": "JPN|2026-11-28|Kyoto|Cerezo Osaka",
@@ -6193,7 +6205,11 @@
 "pick_prob": 45.9,
 "edge": 10.2,
 "conf": 8,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "4-1",
+"result": "1",
+"win": true,
+"profit": 1.41
 },
 {
 "key": "JPN|2026-11-28|Kashima Antlers|Okayama",
@@ -6209,7 +6225,11 @@
 "pick_prob": 57.1,
 "edge": 1.7,
 "conf": 6,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "1-1",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "JPN|2026-11-28|Kashiwa Reysol|Sanfrecce Hiroshima",
@@ -6225,7 +6245,11 @@
 "pick_prob": 36.0,
 "edge": 4.9,
 "conf": 7,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "3-1",
+"result": "1",
+"win": true,
+"profit": 1.9
 },
 {
 "key": "D2|2026-11-28|Dresden|St Pauli",
@@ -6301,7 +6325,11 @@
 "pick_prob": 43.6,
 "edge": 14.4,
 "conf": 10,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "0-0",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "E2|2026-11-28|Peterboro|Cambridge",
@@ -6397,7 +6425,11 @@
 "pick_prob": 28.8,
 "edge": 10.1,
 "conf": 7,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "2-0",
+"result": "1",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "I2|2026-11-28|Empoli|Verona",
@@ -6693,7 +6725,11 @@
 "pick_prob": 41.8,
 "edge": 6.1,
 "conf": 7,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "2-1",
+"result": "1",
+"win": true,
+"profit": 1.55
 },
 {
 "key": "P1|2026-11-28|Academico Viseu|Alverca",
@@ -6769,7 +6805,11 @@
 "pick_prob": 56.5,
 "edge": 10.7,
 "conf": 9,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "0-0",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "B1|2026-11-28|Lommel SK|Waregem",
@@ -6865,7 +6905,11 @@
 "pick_prob": 31.9,
 "edge": 11.1,
 "conf": 9,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "0-1",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "MEX|2026-11-29|Club America|Monterrey",
@@ -6881,7 +6925,11 @@
 "pick_prob": 48.1,
 "edge": 6.4,
 "conf": 7,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "0-2",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "USA|2026-11-29|Portland Timbers|FC Dallas",
@@ -6897,7 +6945,11 @@
 "pick_prob": 35.1,
 "edge": 2.2,
 "conf": 6,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "2-2",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "JPN|2026-11-29|Yokohama F. Marinos|FC Tokyo",
@@ -6913,7 +6965,11 @@
 "pick_prob": 26.5,
 "edge": 20.8,
 "conf": 9,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "1-1",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "I1|2026-11-29|Udinese|Fiorentina",
@@ -6949,7 +7005,11 @@
 "pick_prob": 35.5,
 "edge": 2.3,
 "conf": 6,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "1-0",
+"result": "1",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "SWZ|2026-11-29|Luzern|Lugano",
@@ -6965,7 +7025,11 @@
 "pick_prob": 46.6,
 "edge": 2.6,
 "conf": 6,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "2-2",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "SWE|2026-11-29|Halmstad|Mjallby",
@@ -6981,7 +7045,11 @@
 "pick_prob": 31.3,
 "edge": 68.2,
 "conf": 10,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "2-1",
+"result": "1",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "SWE|2026-11-29|Kalmar|AIK",
@@ -6997,7 +7065,11 @@
 "pick_prob": 33.8,
 "edge": 26.6,
 "conf": 10,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "5-0",
+"result": "1",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "I2|2026-11-29|Sudtirol|Mantova",
@@ -7033,7 +7105,11 @@
 "pick_prob": 31.1,
 "edge": 3.4,
 "conf": 6,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "0-2",
+"result": "2",
+"win": true,
+"profit": 2.33
 },
 {
 "key": "SWE|2026-11-29|Goteborg|Sirius",
@@ -7049,7 +7125,11 @@
 "pick_prob": 26.9,
 "edge": 9.8,
 "conf": 6,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "0-1",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "E0|2026-11-29|Sunderland|Tottenham",
@@ -7085,7 +7165,11 @@
 "pick_prob": 33.4,
 "edge": 9.1,
 "conf": 8,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "0-0",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "I2|2026-11-29|Arezzo|Pisa",
@@ -7141,7 +7225,11 @@
 "pick_prob": 60.2,
 "edge": 3.1,
 "conf": 7,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "2-2",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "F1|2026-11-29|Lyon|Monaco",
@@ -7177,7 +7265,11 @@
 "pick_prob": 30.6,
 "edge": 8.1,
 "conf": 8,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "1-0",
+"result": "1",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "BRA|2026-11-29|Corinthians|Gremio",
@@ -7193,7 +7285,11 @@
 "pick_prob": 22.2,
 "edge": 14.5,
 "conf": 7,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "3-1",
+"result": "1",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "BRA|2026-11-29|Atletico-MG|Vasco",
@@ -7209,7 +7305,11 @@
 "pick_prob": 41.8,
 "edge": 10.0,
 "conf": 8,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "0-2",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "MEX|2026-11-30|Cruz Azul|Club Leon",
@@ -7225,7 +7325,11 @@
 "pick_prob": 61.2,
 "edge": 11.8,
 "conf": 9,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "2-2",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "T1|2026-11-30|Besiktas|Galatasaray",
@@ -7241,7 +7345,11 @@
 "pick_prob": 35.5,
 "edge": 12.2,
 "conf": 9,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "1-1",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "SP2|2026-11-30|Oviedo|Celta B",
@@ -7257,6 +7365,330 @@
 "pick_prob": 19.8,
 "edge": 12.9,
 "conf": 7,
-"created": "2026-11-27T15:03+00:00"
+"created": "2026-11-27T15:03+00:00",
+"score": "2-2",
+"result": "X",
+"win": false,
+"profit": -1.0
+},
+{
+"key": "E2|2026-12-01|Burton|Wigan",
+"date": "2026-12-01",
+"time": "19:45",
+"lg": "E2",
+"league": "League One",
+"flag": "gb-eng",
+"home": "Burton",
+"away": "Wigan",
+"pick": "1",
+"pick_odds": 2.9,
+"pick_prob": 39.8,
+"edge": 15.3,
+"conf": 10,
+"created": "2026-12-01T23:50+00:00"
+},
+{
+"key": "E2|2026-12-01|Cambridge|Leicester",
+"date": "2026-12-01",
+"time": "19:45",
+"lg": "E2",
+"league": "League One",
+"flag": "gb-eng",
+"home": "Cambridge",
+"away": "Leicester",
+"pick": "1",
+"pick_odds": 3.59,
+"pick_prob": 33.7,
+"edge": 21.1,
+"conf": 10,
+"created": "2026-12-01T23:50+00:00"
+},
+{
+"key": "E3|2026-12-01|York|Shrewsbury",
+"date": "2026-12-01",
+"time": "19:45",
+"lg": "E3",
+"league": "League Two",
+"flag": "gb-eng",
+"home": "York",
+"away": "Shrewsbury",
+"pick": "1",
+"pick_odds": 1.81,
+"pick_prob": 63.6,
+"edge": 15.0,
+"conf": 10,
+"created": "2026-12-01T23:50+00:00"
+},
+{
+"key": "E2|2026-12-01|Oxford|Sheffield Weds",
+"date": "2026-12-01",
+"time": "19:45",
+"lg": "E2",
+"league": "League One",
+"flag": "gb-eng",
+"home": "Oxford",
+"away": "Sheffield Weds",
+"pick": "1",
+"pick_odds": 2.1,
+"pick_prob": 53.1,
+"edge": 11.6,
+"conf": 9,
+"created": "2026-12-01T23:50+00:00"
+},
+{
+"key": "E3|2026-12-01|Gillingham|Swindon",
+"date": "2026-12-01",
+"time": "19:45",
+"lg": "E3",
+"league": "League Two",
+"flag": "gb-eng",
+"home": "Gillingham",
+"away": "Swindon",
+"pick": "2",
+"pick_odds": 3.52,
+"pick_prob": 31.0,
+"edge": 9.0,
+"conf": 8,
+"created": "2026-12-01T23:50+00:00"
+},
+{
+"key": "E2|2026-12-01|Mansfield|Stockport",
+"date": "2026-12-01",
+"time": "19:45",
+"lg": "E2",
+"league": "League One",
+"flag": "gb-eng",
+"home": "Mansfield",
+"away": "Stockport",
+"pick": "1",
+"pick_odds": 4.05,
+"pick_prob": 27.4,
+"edge": 11.1,
+"conf": 6,
+"created": "2026-12-01T23:50+00:00"
+},
+{
+"key": "E3|2026-12-01|Barnet|Rotherham",
+"date": "2026-12-01",
+"time": "19:45",
+"lg": "E3",
+"league": "League Two",
+"flag": "gb-eng",
+"home": "Barnet",
+"away": "Rotherham",
+"pick": "1",
+"pick_odds": 1.64,
+"pick_prob": 62.0,
+"edge": 1.7,
+"conf": 6,
+"created": "2026-12-01T23:50+00:00"
+},
+{
+"key": "E3|2026-12-01|Cheltenham|Rochdale",
+"date": "2026-12-01",
+"time": "19:45",
+"lg": "E3",
+"league": "League Two",
+"flag": "gb-eng",
+"home": "Cheltenham",
+"away": "Rochdale",
+"pick": "2",
+"pick_odds": 3.09,
+"pick_prob": 33.7,
+"edge": 4.0,
+"conf": 6,
+"created": "2026-12-01T23:50+00:00"
+},
+{
+"key": "E0|2026-12-01|Coventry|Ipswich",
+"date": "2026-12-01",
+"time": "20:00",
+"lg": "E0",
+"league": "Premier League",
+"flag": "gb-eng",
+"home": "Coventry",
+"away": "Ipswich",
+"pick": "1",
+"pick_odds": 2.39,
+"pick_prob": 44.7,
+"edge": 6.8,
+"conf": 7,
+"created": "2026-12-01T23:50+00:00"
+},
+{
+"key": "E0|2026-12-02|Hull|Nott'm Forest",
+"date": "2026-12-02",
+"time": "19:30",
+"lg": "E0",
+"league": "Premier League",
+"flag": "gb-eng",
+"home": "Hull",
+"away": "Nott'm Forest",
+"pick": "1",
+"pick_odds": 3.8,
+"pick_prob": 30.9,
+"edge": 17.5,
+"conf": 10,
+"created": "2026-12-01T23:50+00:00"
+},
+{
+"key": "SC0|2026-12-02|St Johnstone|St Mirren",
+"date": "2026-12-02",
+"time": "19:45",
+"lg": "SC0",
+"league": "Premiership",
+"flag": "gb-sct",
+"home": "St Johnstone",
+"away": "St Mirren",
+"pick": "1",
+"pick_odds": 1.96,
+"pick_prob": 56.2,
+"edge": 10.1,
+"conf": 9,
+"created": "2026-12-01T23:50+00:00"
+},
+{
+"key": "SC0|2026-12-02|Hearts|Aberdeen",
+"date": "2026-12-02",
+"time": "19:45",
+"lg": "SC0",
+"league": "Premiership",
+"flag": "gb-sct",
+"home": "Hearts",
+"away": "Aberdeen",
+"pick": "1",
+"pick_odds": 1.56,
+"pick_prob": 67.1,
+"edge": 4.7,
+"conf": 7,
+"created": "2026-12-01T23:50+00:00"
+},
+{
+"key": "SC0|2026-12-02|Falkirk|Motherwell",
+"date": "2026-12-02",
+"time": "19:45",
+"lg": "SC0",
+"league": "Premiership",
+"flag": "gb-sct",
+"home": "Falkirk",
+"away": "Motherwell",
+"pick": "1",
+"pick_odds": 2.28,
+"pick_prob": 44.7,
+"edge": 2.0,
+"conf": 6,
+"created": "2026-12-01T23:50+00:00"
+},
+{
+"key": "BRA|2026-12-03|Athletico-PR|Sao Paulo",
+"date": "2026-12-03",
+"time": "00:30",
+"lg": "BRA",
+"league": "Brasileirão",
+"flag": "br",
+"home": "Athletico-PR",
+"away": "Sao Paulo",
+"pick": "2",
+"pick_odds": 5.88,
+"pick_prob": 22.1,
+"edge": 29.8,
+"conf": 10,
+"created": "2026-12-01T23:50+00:00"
+},
+{
+"key": "BRA|2026-12-03|Bragantino|Fluminense",
+"date": "2026-12-03",
+"time": "00:30",
+"lg": "BRA",
+"league": "Brasileirão",
+"flag": "br",
+"home": "Bragantino",
+"away": "Fluminense",
+"pick": "2",
+"pick_odds": 4.15,
+"pick_prob": 30.4,
+"edge": 26.0,
+"conf": 10,
+"created": "2026-12-01T23:50+00:00"
+},
+{
+"key": "BRA|2026-12-03|Cruzeiro|Internacional",
+"date": "2026-12-03",
+"time": "00:30",
+"lg": "BRA",
+"league": "Brasileirão",
+"flag": "br",
+"home": "Cruzeiro",
+"away": "Internacional",
+"pick": "1",
+"pick_odds": 2.45,
+"pick_prob": 51.0,
+"edge": 24.9,
+"conf": 10,
+"created": "2026-12-01T23:50+00:00"
+},
+{
+"key": "BRA|2026-12-03|Palmeiras|Coritiba",
+"date": "2026-12-03",
+"time": "00:30",
+"lg": "BRA",
+"league": "Brasileirão",
+"flag": "br",
+"home": "Palmeiras",
+"away": "Coritiba",
+"pick": "1",
+"pick_odds": 2.55,
+"pick_prob": 54.7,
+"edge": 39.5,
+"conf": 10,
+"created": "2026-12-01T23:50+00:00"
+},
+{
+"key": "BRA|2026-12-03|Remo|Corinthians",
+"date": "2026-12-03",
+"time": "00:30",
+"lg": "BRA",
+"league": "Brasileirão",
+"flag": "br",
+"home": "Remo",
+"away": "Corinthians",
+"pick": "1",
+"pick_odds": 5.53,
+"pick_prob": 24.0,
+"edge": 32.5,
+"conf": 10,
+"created": "2026-12-01T23:50+00:00"
+},
+{
+"key": "BRA|2026-12-03|Gremio|Mirassol",
+"date": "2026-12-03",
+"time": "00:30",
+"lg": "BRA",
+"league": "Brasileirão",
+"flag": "br",
+"home": "Gremio",
+"away": "Mirassol",
+"pick": "2",
+"pick_odds": 4.03,
+"pick_prob": 28.5,
+"edge": 14.9,
+"conf": 7,
+"created": "2026-12-01T23:50+00:00"
+},
+{
+"key": "E0|2026-12-03|Tottenham|Fulham",
+"date": "2026-12-03",
+"time": "20:00",
+"lg": "E0",
+"league": "Premier League",
+"flag": "gb-eng",
+"home": "Tottenham",
+"away": "Fulham",
+"pick": "2",
+"pick_odds": 4.5,
+"pick_prob": 24.4,
+"edge": 9.8,
+"conf": 6,
+"created": "2026-12-01T23:50+00:00"
 }
 ]
