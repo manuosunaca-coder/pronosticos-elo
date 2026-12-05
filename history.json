@@ -7911,8 +7911,8 @@
 "pick": "1",
 "pick_odds": 2.66,
 "pick_prob": 41.5,
-"edge": 10.5,
-"conf": 8,
+"edge": 10.9,
+"conf": 9,
 "created": "2026-12-04T21:29+00:00"
 },
 {
@@ -7943,7 +7943,7 @@
 "pick": "2",
 "pick_odds": 5.48,
 "pick_prob": 22.3,
-"edge": 22.2,
+"edge": 22.6,
 "conf": 10,
 "created": "2026-12-04T21:29+00:00"
 },
@@ -7975,7 +7975,7 @@
 "pick": "1",
 "pick_odds": 2.52,
 "pick_prob": 44.2,
-"edge": 11.5,
+"edge": 11.3,
 "conf": 9,
 "created": "2026-12-04T21:29+00:00"
 },
@@ -8007,7 +8007,7 @@
 "pick": "2",
 "pick_odds": 4.26,
 "pick_prob": 25.9,
-"edge": 10.2,
+"edge": 10.6,
 "conf": 6,
 "created": "2026-12-04T21:29+00:00"
 },
@@ -8023,7 +8023,7 @@
 "pick": "1",
 "pick_odds": 3.13,
 "pick_prob": 33.4,
-"edge": 4.5,
+"edge": 4.3,
 "conf": 6,
 "created": "2026-12-04T21:29+00:00"
 },
@@ -8039,7 +8039,7 @@
 "pick": "2",
 "pick_odds": 2.3,
 "pick_prob": 45.0,
-"edge": 3.6,
+"edge": 3.8,
 "conf": 6,
 "created": "2026-12-04T21:29+00:00"
 },
@@ -8103,7 +8103,7 @@
 "pick": "1",
 "pick_odds": 3.47,
 "pick_prob": 31.9,
-"edge": 10.8,
+"edge": 11.0,
 "conf": 9,
 "created": "2026-12-04T21:29+00:00"
 },
@@ -8119,7 +8119,7 @@
 "pick": "2",
 "pick_odds": 2.21,
 "pick_prob": 46.9,
-"edge": 3.7,
+"edge": 3.4,
 "conf": 6,
 "created": "2026-12-04T21:29+00:00"
 },
@@ -8199,7 +8199,7 @@
 "pick": "1",
 "pick_odds": 2.11,
 "pick_prob": 49.0,
-"edge": 3.4,
+"edge": 2.7,
 "conf": 6,
 "created": "2026-12-04T21:29+00:00"
 },
@@ -8263,7 +8263,7 @@
 "pick": "2",
 "pick_odds": 1.82,
 "pick_prob": 55.1,
-"edge": 0.4,
+"edge": 0.3,
 "conf": 6,
 "created": "2026-12-04T21:29+00:00"
 },
@@ -8279,7 +8279,7 @@
 "pick": "2",
 "pick_odds": 2.94,
 "pick_prob": 41.9,
-"edge": 23.3,
+"edge": 23.1,
 "conf": 10,
 "created": "2026-12-04T21:29+00:00"
 },
@@ -8311,7 +8311,7 @@
 "pick": "1",
 "pick_odds": 3.32,
 "pick_prob": 30.8,
-"edge": 2.2,
+"edge": 1.9,
 "conf": 6,
 "created": "2026-12-04T21:29+00:00"
 },
@@ -8327,8 +8327,8 @@
 "pick": "1",
 "pick_odds": 2.94,
 "pick_prob": 35.4,
-"edge": 4.1,
-"conf": 6,
+"edge": 4.8,
+"conf": 7,
 "created": "2026-12-04T21:29+00:00"
 },
 {
@@ -8343,7 +8343,7 @@
 "pick": "1",
 "pick_odds": 1.77,
 "pick_prob": 58.2,
-"edge": 3.0,
+"edge": 2.8,
 "conf": 6,
 "created": "2026-12-04T21:29+00:00"
 },
@@ -8359,7 +8359,7 @@
 "pick": "1",
 "pick_odds": 3.29,
 "pick_prob": 31.1,
-"edge": 2.3,
+"edge": 1.8,
 "conf": 6,
 "created": "2026-12-04T21:29+00:00"
 },
@@ -8375,7 +8375,7 @@
 "pick": "2",
 "pick_odds": 3.93,
 "pick_prob": 27.6,
-"edge": 8.4,
+"edge": 7.9,
 "conf": 6,
 "created": "2026-12-04T21:29+00:00"
 }
