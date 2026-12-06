@@ -8135,7 +8135,7 @@
 "pick": "2",
 "pick_odds": 5.87,
 "pick_prob": 19.7,
-"edge": 15.7,
+"edge": 15.3,
 "conf": 8,
 "created": "2026-12-04T21:29+00:00"
 },
@@ -8183,7 +8183,7 @@
 "pick": "2",
 "pick_odds": 2.81,
 "pick_prob": 38.1,
-"edge": 7.1,
+"edge": 6.8,
 "conf": 7,
 "created": "2026-12-04T21:29+00:00"
 },
@@ -8218,6 +8218,22 @@
 "edge": 2.2,
 "conf": 6,
 "created": "2026-12-04T21:29+00:00"
+},
+{
+"key": "I1|2026-12-06|Lazio|Atalanta",
+"date": "2026-12-06",
+"time": "14:00",
+"lg": "I1",
+"league": "Serie A",
+"flag": "it",
+"home": "Lazio",
+"away": "Atalanta",
+"pick": "1",
+"pick_odds": 1.97,
+"pick_prob": 51.8,
+"edge": 2.0,
+"conf": 6,
+"created": "2026-12-06T14:23+00:00"
 },
 {
 "key": "ROU|2026-12-06|FC Botosani|U. Cluj",
@@ -8295,7 +8311,7 @@
 "pick": "2",
 "pick_odds": 1.94,
 "pick_prob": 55.2,
-"edge": 7.2,
+"edge": 7.3,
 "conf": 8,
 "created": "2026-12-04T21:29+00:00"
 },
@@ -8311,7 +8327,7 @@
 "pick": "1",
 "pick_odds": 3.32,
 "pick_prob": 30.8,
-"edge": 1.9,
+"edge": 2.4,
 "conf": 6,
 "created": "2026-12-04T21:29+00:00"
 },
@@ -8327,9 +8343,25 @@
 "pick": "1",
 "pick_odds": 2.94,
 "pick_prob": 35.4,
-"edge": 4.8,
-"conf": 7,
+"edge": 4.1,
+"conf": 6,
 "created": "2026-12-04T21:29+00:00"
+},
+{
+"key": "MEX|2026-12-07|Guadalajara Chivas|Monterrey",
+"date": "2026-12-07",
+"time": "02:07",
+"lg": "MEX",
+"league": "Liga MX",
+"flag": "mx",
+"home": "Guadalajara Chivas",
+"away": "Monterrey",
+"pick": "1",
+"pick_odds": 2.12,
+"pick_prob": 47.9,
+"edge": 1.6,
+"conf": 6,
+"created": "2026-12-06T14:23+00:00"
 },
 {
 "key": "SP2|2026-12-07|Burgos|Cadiz",
@@ -8343,7 +8375,7 @@
 "pick": "1",
 "pick_odds": 1.77,
 "pick_prob": 58.2,
-"edge": 2.8,
+"edge": 3.0,
 "conf": 6,
 "created": "2026-12-04T21:29+00:00"
 },
@@ -8359,7 +8391,7 @@
 "pick": "1",
 "pick_odds": 3.29,
 "pick_prob": 31.1,
-"edge": 1.8,
+"edge": 2.3,
 "conf": 6,
 "created": "2026-12-04T21:29+00:00"
 },
@@ -8375,7 +8407,7 @@
 "pick": "2",
 "pick_odds": 3.93,
 "pick_prob": 27.6,
-"edge": 7.9,
+"edge": 7.6,
 "conf": 6,
 "created": "2026-12-04T21:29+00:00"
 }
