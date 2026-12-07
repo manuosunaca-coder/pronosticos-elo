@@ -8343,7 +8343,7 @@
 "pick": "1",
 "pick_odds": 2.94,
 "pick_prob": 35.4,
-"edge": 4.1,
+"edge": 3.7,
 "conf": 6,
 "created": "2026-12-04T21:29+00:00"
 },
@@ -8375,8 +8375,8 @@
 "pick": "1",
 "pick_odds": 1.77,
 "pick_prob": 58.2,
-"edge": 3.0,
-"conf": 6,
+"edge": 3.2,
+"conf": 7,
 "created": "2026-12-04T21:29+00:00"
 },
 {
@@ -8407,7 +8407,7 @@
 "pick": "2",
 "pick_odds": 3.93,
 "pick_prob": 27.6,
-"edge": 7.6,
+"edge": 7.3,
 "conf": 6,
 "created": "2026-12-04T21:29+00:00"
 }
