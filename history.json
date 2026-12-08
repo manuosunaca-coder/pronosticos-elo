@@ -7885,7 +7885,11 @@
 "pick_prob": 34.8,
 "edge": 9.7,
 "conf": 8,
-"created": "2026-12-04T21:29+00:00"
+"created": "2026-12-04T21:29+00:00",
+"score": "1-0",
+"result": "1",
+"win": true,
+"profit": 2.15
 },
 {
 "key": "E1|2026-12-04|Sheffield United|West Ham",
@@ -7921,7 +7925,11 @@
 "pick_prob": 44.5,
 "edge": 12.2,
 "conf": 9,
-"created": "2026-12-04T21:29+00:00"
+"created": "2026-12-04T21:29+00:00",
+"score": "1-0",
+"result": "1",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "JPN|2026-12-05|V-Varen Nagasaki|Shimizu S-Pulse",
@@ -7937,7 +7945,11 @@
 "pick_prob": 41.5,
 "edge": 10.9,
 "conf": 9,
-"created": "2026-12-04T21:29+00:00"
+"created": "2026-12-04T21:29+00:00",
+"score": "2-2",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "SP1|2026-12-05|Santander|La Coruna",
@@ -8173,7 +8185,11 @@
 "pick_prob": 31.9,
 "edge": 11.0,
 "conf": 9,
-"created": "2026-12-04T21:29+00:00"
+"created": "2026-12-04T21:29+00:00",
+"score": "0-1",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "N1|2026-12-05|AZ Alkmaar|PSV Eindhoven",
@@ -8209,7 +8225,11 @@
 "pick_prob": 19.7,
 "edge": 15.3,
 "conf": 8,
-"created": "2026-12-04T21:29+00:00"
+"created": "2026-12-04T21:29+00:00",
+"score": "2-0",
+"result": "1",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "JPN|2026-12-06|Kashiwa Reysol|Avispa Fukuoka",
@@ -8225,7 +8245,11 @@
 "pick_prob": 70.4,
 "edge": 4.9,
 "conf": 7,
-"created": "2026-12-04T21:29+00:00"
+"created": "2026-12-04T21:29+00:00",
+"score": "1-0",
+"result": "1",
+"win": true,
+"profit": 0.49
 },
 {
 "key": "JPN|2026-12-06|Machida|Okayama",
@@ -8241,7 +8265,11 @@
 "pick_prob": 57.4,
 "edge": 5.1,
 "conf": 7,
-"created": "2026-12-04T21:29+00:00"
+"created": "2026-12-04T21:29+00:00",
+"score": "1-1",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "NOR|2026-12-06|Sarpsborg 08|Brann",
@@ -8257,7 +8285,11 @@
 "pick_prob": 38.1,
 "edge": 6.8,
 "conf": 7,
-"created": "2026-12-04T21:29+00:00"
+"created": "2026-12-04T21:29+00:00",
+"score": "3-2",
+"result": "1",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "AUT|2026-12-06|Ried|Tirol",
@@ -8273,7 +8305,11 @@
 "pick_prob": 49.0,
 "edge": 2.7,
 "conf": 6,
-"created": "2026-12-04T21:29+00:00"
+"created": "2026-12-04T21:29+00:00",
+"score": "4-2",
+"result": "1",
+"win": true,
+"profit": 1.11
 },
 {
 "key": "POL|2026-12-06|Pogon Szczecin|Gornik Zabrze",
@@ -8289,7 +8325,11 @@
 "pick_prob": 32.5,
 "edge": 2.2,
 "conf": 6,
-"created": "2026-12-04T21:29+00:00"
+"created": "2026-12-04T21:29+00:00",
+"score": "0-2",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "I1|2026-12-06|Lazio|Atalanta",
@@ -8325,7 +8365,11 @@
 "pick_prob": 45.5,
 "edge": 1.6,
 "conf": 6,
-"created": "2026-12-04T21:29+00:00"
+"created": "2026-12-04T21:29+00:00",
+"score": "1-4",
+"result": "2",
+"win": true,
+"profit": 1.23
 },
 {
 "key": "P1|2026-12-06|Estrela|Gil Vicente",
@@ -8361,7 +8405,11 @@
 "pick_prob": 55.1,
 "edge": 0.3,
 "conf": 6,
-"created": "2026-12-04T21:29+00:00"
+"created": "2026-12-04T21:29+00:00",
+"score": "2-2",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "I2|2026-12-06|Verona|Palermo",
@@ -8437,7 +8485,11 @@
 "pick_prob": 35.4,
 "edge": 3.7,
 "conf": 6,
-"created": "2026-12-04T21:29+00:00"
+"created": "2026-12-04T21:29+00:00",
+"score": "2-0",
+"result": "1",
+"win": true,
+"profit": 1.94
 },
 {
 "key": "MEX|2026-12-07|Guadalajara Chivas|Monterrey",
@@ -8453,7 +8505,11 @@
 "pick_prob": 47.9,
 "edge": 1.6,
 "conf": 6,
-"created": "2026-12-06T14:23+00:00"
+"created": "2026-12-06T14:23+00:00",
+"score": "1-1",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "SP2|2026-12-07|Burgos|Cadiz",
@@ -8514,5 +8570,213 @@
 "result": "1",
 "win": false,
 "profit": -1.0
+},
+{
+"key": "I2|2026-12-08|Benevento|Padova",
+"date": "2026-12-08",
+"time": "11:30",
+"lg": "I2",
+"league": "Serie B",
+"flag": "it",
+"home": "Benevento",
+"away": "Padova",
+"pick": "2",
+"pick_odds": 5.73,
+"pick_prob": 19.3,
+"edge": 10.7,
+"conf": 6,
+"created": "2026-12-08T16:41+00:00"
+},
+{
+"key": "I2|2026-12-08|Carrarese|Pisa",
+"date": "2026-12-08",
+"time": "14:00",
+"lg": "I2",
+"league": "Serie B",
+"flag": "it",
+"home": "Carrarese",
+"away": "Pisa",
+"pick": "1",
+"pick_odds": 2.69,
+"pick_prob": 38.2,
+"edge": 2.8,
+"conf": 6,
+"created": "2026-12-08T16:41+00:00"
+},
+{
+"key": "I2|2026-12-08|Vicenza|Mantova",
+"date": "2026-12-08",
+"time": "14:00",
+"lg": "I2",
+"league": "Serie B",
+"flag": "it",
+"home": "Vicenza",
+"away": "Mantova",
+"pick": "1",
+"pick_odds": 3.33,
+"pick_prob": 30.5,
+"edge": 1.7,
+"conf": 6,
+"created": "2026-12-08T16:41+00:00"
+},
+{
+"key": "I2|2026-12-08|Sampdoria|Modena",
+"date": "2026-12-08",
+"time": "18:30",
+"lg": "I2",
+"league": "Serie B",
+"flag": "it",
+"home": "Sampdoria",
+"away": "Modena",
+"pick": "2",
+"pick_odds": 2.13,
+"pick_prob": 47.9,
+"edge": 1.9,
+"conf": 6,
+"created": "2026-12-08T16:41+00:00"
+},
+{
+"key": "E1|2026-12-08|Blackburn|Norwich",
+"date": "2026-12-08",
+"time": "19:45",
+"lg": "E1",
+"league": "Championship",
+"flag": "gb-eng",
+"home": "Blackburn",
+"away": "Norwich",
+"pick": "1",
+"pick_odds": 3.3,
+"pick_prob": 31.7,
+"edge": 4.5,
+"conf": 6,
+"created": "2026-12-08T16:41+00:00"
+},
+{
+"key": "E1|2026-12-08|QPR|Wolves",
+"date": "2026-12-08",
+"time": "19:45",
+"lg": "E1",
+"league": "Championship",
+"flag": "gb-eng",
+"home": "QPR",
+"away": "Wolves",
+"pick": "1",
+"pick_odds": 3.19,
+"pick_prob": 32.5,
+"edge": 3.6,
+"conf": 6,
+"created": "2026-12-08T16:41+00:00"
+},
+{
+"key": "I2|2026-12-09|Verona|Avellino",
+"date": "2026-12-09",
+"time": "18:00",
+"lg": "I2",
+"league": "Serie B",
+"flag": "it",
+"home": "Verona",
+"away": "Avellino",
+"pick": "2",
+"pick_odds": 4.29,
+"pick_prob": 28.2,
+"edge": 20.9,
+"conf": 9,
+"created": "2026-12-08T16:41+00:00"
+},
+{
+"key": "I2|2026-12-09|Palermo|Cremonese",
+"date": "2026-12-09",
+"time": "19:00",
+"lg": "I2",
+"league": "Serie B",
+"flag": "it",
+"home": "Palermo",
+"away": "Cremonese",
+"pick": "1",
+"pick_odds": 1.82,
+"pick_prob": 57.1,
+"edge": 3.8,
+"conf": 7,
+"created": "2026-12-08T16:41+00:00"
+},
+{
+"key": "I2|2026-12-09|Arezzo|Cesena",
+"date": "2026-12-09",
+"time": "19:00",
+"lg": "I2",
+"league": "Serie B",
+"flag": "it",
+"home": "Arezzo",
+"away": "Cesena",
+"pick": "1",
+"pick_odds": 2.88,
+"pick_prob": 35.3,
+"edge": 1.7,
+"conf": 6,
+"created": "2026-12-08T16:41+00:00"
+},
+{
+"key": "E1|2026-12-09|Lincoln|Stoke",
+"date": "2026-12-09",
+"time": "19:45",
+"lg": "E1",
+"league": "Championship",
+"flag": "gb-eng",
+"home": "Lincoln",
+"away": "Stoke",
+"pick": "1",
+"pick_odds": 3.08,
+"pick_prob": 34.9,
+"edge": 7.3,
+"conf": 7,
+"created": "2026-12-08T16:41+00:00"
+},
+{
+"key": "SP2|2026-12-09|Andorra|Mallorca",
+"date": "2026-12-09",
+"time": "20:00",
+"lg": "SP2",
+"league": "LaLiga Hypermotion",
+"flag": "es",
+"home": "Andorra",
+"away": "Mallorca",
+"pick": "2",
+"pick_odds": 2.72,
+"pick_prob": 40.9,
+"edge": 11.2,
+"conf": 9,
+"created": "2026-12-08T16:41+00:00"
+},
+{
+"key": "E1|2026-12-09|Southampton|Burnley",
+"date": "2026-12-09",
+"time": "20:00",
+"lg": "E1",
+"league": "Championship",
+"flag": "gb-eng",
+"home": "Southampton",
+"away": "Burnley",
+"pick": "1",
+"pick_odds": 1.64,
+"pick_prob": 61.5,
+"edge": 0.9,
+"conf": 6,
+"created": "2026-12-08T16:41+00:00"
+},
+{
+"key": "MEX|2026-12-11|Cruz Azul|Guadalajara Chivas",
+"date": "2026-12-11",
+"time": "02:00",
+"lg": "MEX",
+"league": "Liga MX",
+"flag": "mx",
+"home": "Cruz Azul",
+"away": "Guadalajara Chivas",
+"pick": "1",
+"pick_odds": 2.14,
+"pick_prob": 48.0,
+"edge": 2.7,
+"conf": 6,
+"created": "2026-12-08T16:41+00:00"
 }
 ]
