@@ -8585,7 +8585,11 @@
 "pick_prob": 19.3,
 "edge": 10.7,
 "conf": 6,
-"created": "2026-12-08T16:41+00:00"
+"created": "2026-12-08T16:41+00:00",
+"score": "3-1",
+"result": "1",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "I2|2026-12-08|Carrarese|Pisa",
@@ -8601,7 +8605,11 @@
 "pick_prob": 38.2,
 "edge": 2.8,
 "conf": 6,
-"created": "2026-12-08T16:41+00:00"
+"created": "2026-12-08T16:41+00:00",
+"score": "2-0",
+"result": "1",
+"win": true,
+"profit": 1.69
 },
 {
 "key": "I2|2026-12-08|Vicenza|Mantova",
@@ -8617,7 +8625,11 @@
 "pick_prob": 30.5,
 "edge": 1.7,
 "conf": 6,
-"created": "2026-12-08T16:41+00:00"
+"created": "2026-12-08T16:41+00:00",
+"score": "1-4",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "I2|2026-12-08|Sampdoria|Modena",
@@ -8633,7 +8645,11 @@
 "pick_prob": 47.9,
 "edge": 1.9,
 "conf": 6,
-"created": "2026-12-08T16:41+00:00"
+"created": "2026-12-08T16:41+00:00",
+"score": "1-0",
+"result": "1",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "E1|2026-12-08|Blackburn|Norwich",
@@ -8649,7 +8665,11 @@
 "pick_prob": 31.7,
 "edge": 4.5,
 "conf": 6,
-"created": "2026-12-08T16:41+00:00"
+"created": "2026-12-08T16:41+00:00",
+"score": "2-2",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "E1|2026-12-08|QPR|Wolves",
@@ -8665,7 +8685,11 @@
 "pick_prob": 32.5,
 "edge": 3.6,
 "conf": 6,
-"created": "2026-12-08T16:41+00:00"
+"created": "2026-12-08T16:41+00:00",
+"score": "0-1",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "I2|2026-12-09|Verona|Avellino",
@@ -8681,7 +8705,11 @@
 "pick_prob": 28.2,
 "edge": 21.2,
 "conf": 10,
-"created": "2026-12-08T16:41+00:00"
+"created": "2026-12-08T16:41+00:00",
+"score": "1-0",
+"result": "1",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "I2|2026-12-09|Palermo|Cremonese",
@@ -8697,7 +8725,11 @@
 "pick_prob": 57.1,
 "edge": 3.7,
 "conf": 7,
-"created": "2026-12-08T16:41+00:00"
+"created": "2026-12-08T16:41+00:00",
+"score": "2-2",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "I2|2026-12-09|Arezzo|Cesena",
@@ -8713,7 +8745,11 @@
 "pick_prob": 35.3,
 "edge": 2.1,
 "conf": 6,
-"created": "2026-12-08T16:41+00:00"
+"created": "2026-12-08T16:41+00:00",
+"score": "2-1",
+"result": "1",
+"win": true,
+"profit": 1.88
 },
 {
 "key": "E1|2026-12-09|Lincoln|Stoke",
@@ -8729,7 +8765,11 @@
 "pick_prob": 34.9,
 "edge": 6.9,
 "conf": 7,
-"created": "2026-12-08T16:41+00:00"
+"created": "2026-12-08T16:41+00:00",
+"score": "2-0",
+"result": "1",
+"win": true,
+"profit": 2.08
 },
 {
 "key": "SP2|2026-12-09|Andorra|Mallorca",
@@ -8745,7 +8785,11 @@
 "pick_prob": 40.9,
 "edge": 11.2,
 "conf": 9,
-"created": "2026-12-08T16:41+00:00"
+"created": "2026-12-08T16:41+00:00",
+"score": "1-0",
+"result": "1",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "E1|2026-12-09|Southampton|Burnley",
@@ -8761,7 +8805,11 @@
 "pick_prob": 61.5,
 "edge": 0.8,
 "conf": 6,
-"created": "2026-12-08T16:41+00:00"
+"created": "2026-12-08T16:41+00:00",
+"score": "1-1",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "MEX|2026-12-11|Cruz Azul|Guadalajara Chivas",
@@ -8775,7 +8823,7 @@
 "pick": "1",
 "pick_odds": 2.14,
 "pick_prob": 48.0,
-"edge": 2.5,
+"edge": 3.5,
 "conf": 6,
 "created": "2026-12-08T16:41+00:00"
 }
