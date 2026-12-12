@@ -8971,7 +8971,7 @@
 "pick": "1",
 "pick_odds": 4.65,
 "pick_prob": 26.9,
-"edge": 25.2,
+"edge": 25.9,
 "conf": 10,
 "created": "2026-12-11T21:56+00:00"
 },
@@ -8987,7 +8987,7 @@
 "pick": "2",
 "pick_odds": 2.48,
 "pick_prob": 43.5,
-"edge": 7.8,
+"edge": 9.6,
 "conf": 8,
 "created": "2026-12-11T21:56+00:00"
 },
@@ -9003,7 +9003,7 @@
 "pick": "2",
 "pick_odds": 3.89,
 "pick_prob": 29.3,
-"edge": 13.8,
+"edge": 13.0,
 "conf": 8,
 "created": "2026-12-11T21:56+00:00"
 },
@@ -9035,7 +9035,7 @@
 "pick": "1",
 "pick_odds": 2.34,
 "pick_prob": 48.7,
-"edge": 14.0,
+"edge": 14.7,
 "conf": 10,
 "created": "2026-12-11T21:56+00:00"
 },
@@ -9051,8 +9051,8 @@
 "pick": "1",
 "pick_odds": 1.67,
 "pick_prob": 65.6,
-"edge": 9.6,
-"conf": 9,
+"edge": 8.8,
+"conf": 8,
 "created": "2026-12-11T21:56+00:00"
 },
 {
@@ -9067,9 +9067,25 @@
 "pick": "1",
 "pick_odds": 3.51,
 "pick_prob": 30.6,
-"edge": 7.4,
-"conf": 7,
+"edge": 9.8,
+"conf": 8,
 "created": "2026-12-11T21:56+00:00"
+},
+{
+"key": "E1|2026-12-12|Blackburn|Derby",
+"date": "2026-12-12",
+"time": "15:00",
+"lg": "E1",
+"league": "Championship",
+"flag": "gb-eng",
+"home": "Blackburn",
+"away": "Derby",
+"pick": "1",
+"pick_odds": 2.24,
+"pick_prob": 46.0,
+"edge": 3.1,
+"conf": 6,
+"created": "2026-12-12T06:33+00:00"
 },
 {
 "key": "P1|2026-12-12|Estoril|Santa Clara",
@@ -9099,9 +9115,25 @@
 "pick": "1",
 "pick_odds": 3.31,
 "pick_prob": 31.2,
-"edge": 3.2,
-"conf": 6,
+"edge": 6.4,
+"conf": 7,
 "created": "2026-12-11T21:56+00:00"
+},
+{
+"key": "G1|2026-12-12|Levadeiakos|Asteras Tripolis",
+"date": "2026-12-12",
+"time": "16:30",
+"lg": "G1",
+"league": "Super League",
+"flag": "gr",
+"home": "Levadeiakos",
+"away": "Asteras Tripolis",
+"pick": "1",
+"pick_odds": 2.17,
+"pick_prob": 47.0,
+"edge": 2.0,
+"conf": 6,
+"created": "2026-12-12T06:33+00:00"
 },
 {
 "key": "E0|2026-12-12|Man City|Chelsea",
@@ -9115,7 +9147,7 @@
 "pick": "1",
 "pick_odds": 1.59,
 "pick_prob": 63.4,
-"edge": 0.7,
+"edge": 0.3,
 "conf": 6,
 "created": "2026-12-11T21:56+00:00"
 },
@@ -9163,7 +9195,7 @@
 "pick": "2",
 "pick_odds": 3.25,
 "pick_prob": 31.6,
-"edge": 2.7,
+"edge": 3.9,
 "conf": 6,
 "created": "2026-12-11T21:56+00:00"
 },
@@ -9179,7 +9211,7 @@
 "pick": "1",
 "pick_odds": 3.44,
 "pick_prob": 30.6,
-"edge": 5.3,
+"edge": 5.8,
 "conf": 7,
 "created": "2026-12-11T21:56+00:00"
 },
@@ -9195,8 +9227,8 @@
 "pick": "1",
 "pick_odds": 3.38,
 "pick_prob": 34.7,
-"edge": 17.3,
-"conf": 10,
+"edge": 9.5,
+"conf": 8,
 "created": "2026-12-11T21:56+00:00"
 },
 {
@@ -9227,7 +9259,7 @@
 "pick": "1",
 "pick_odds": 3.68,
 "pick_prob": 33.3,
-"edge": 22.7,
+"edge": 23.5,
 "conf": 10,
 "created": "2026-12-11T21:56+00:00"
 },
@@ -9243,8 +9275,8 @@
 "pick": "1",
 "pick_odds": 3.68,
 "pick_prob": 30.4,
-"edge": 11.8,
-"conf": 9,
+"edge": 8.8,
+"conf": 6,
 "created": "2026-12-11T21:56+00:00"
 },
 {
@@ -9259,7 +9291,7 @@
 "pick": "1",
 "pick_odds": 3.35,
 "pick_prob": 33.6,
-"edge": 12.6,
+"edge": 11.1,
 "conf": 9,
 "created": "2026-12-11T21:56+00:00"
 },
@@ -9275,9 +9307,25 @@
 "pick": "1",
 "pick_odds": 3.26,
 "pick_prob": 33.3,
-"edge": 8.6,
+"edge": 10.3,
 "conf": 8,
 "created": "2026-12-11T21:56+00:00"
+},
+{
+"key": "P1|2026-12-13|Moreirense|Famalicao",
+"date": "2026-12-13",
+"time": "15:30",
+"lg": "P1",
+"league": "Liga Portugal",
+"flag": "pt",
+"home": "Moreirense",
+"away": "Famalicao",
+"pick": "1",
+"pick_odds": 3.28,
+"pick_prob": 31.7,
+"edge": 4.1,
+"conf": 6,
+"created": "2026-12-12T06:33+00:00"
 },
 {
 "key": "NOR|2026-12-13|Start|Kristiansund",
@@ -9291,8 +9339,8 @@
 "pick": "1",
 "pick_odds": 3.78,
 "pick_prob": 28.8,
-"edge": 8.9,
-"conf": 6,
+"edge": 10.3,
+"conf": 7,
 "created": "2026-12-11T21:56+00:00"
 },
 {
@@ -9307,8 +9355,8 @@
 "pick": "1",
 "pick_odds": 3.63,
 "pick_prob": 30.4,
-"edge": 10.3,
-"conf": 8,
+"edge": 7.9,
+"conf": 6,
 "created": "2026-12-11T21:56+00:00"
 },
 {
@@ -9339,7 +9387,7 @@
 "pick": "1",
 "pick_odds": 5.45,
 "pick_prob": 25.7,
-"edge": 39.9,
+"edge": 39.5,
 "conf": 10,
 "created": "2026-12-11T21:56+00:00"
 },
@@ -9355,7 +9403,7 @@
 "pick": "2",
 "pick_odds": 5.81,
 "pick_prob": 19.6,
-"edge": 13.6,
+"edge": 12.8,
 "conf": 7,
 "created": "2026-12-11T21:56+00:00"
 },
@@ -9371,8 +9419,8 @@
 "pick": "2",
 "pick_odds": 5.88,
 "pick_prob": 19.5,
-"edge": 14.9,
-"conf": 7,
+"edge": 17.1,
+"conf": 8,
 "created": "2026-12-11T21:56+00:00"
 },
 {
@@ -9387,7 +9435,7 @@
 "pick": "2",
 "pick_odds": 3.21,
 "pick_prob": 32.0,
-"edge": 2.8,
+"edge": 2.1,
 "conf": 6,
 "created": "2026-12-11T21:56+00:00"
 },
@@ -9403,7 +9451,7 @@
 "pick": "1",
 "pick_odds": 4.51,
 "pick_prob": 29.6,
-"edge": 33.3,
+"edge": 32.0,
 "conf": 10,
 "created": "2026-12-11T21:56+00:00"
 }
