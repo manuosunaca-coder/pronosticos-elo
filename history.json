@@ -8845,7 +8845,11 @@
 "pick_prob": 19.3,
 "edge": 11.0,
 "conf": 6,
-"created": "2026-12-11T21:56+00:00"
+"created": "2026-12-11T21:56+00:00",
+"score": "2-0",
+"result": "1",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "F2|2026-12-11|Nantes|Annecy",
@@ -9261,7 +9265,11 @@
 "pick_prob": 33.1,
 "edge": 33.2,
 "conf": 10,
-"created": "2026-12-11T21:56+00:00"
+"created": "2026-12-11T21:56+00:00",
+"score": "0-0",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "USA|2026-12-12|New England Revolution|Charlotte",
@@ -9277,7 +9285,11 @@
 "pick_prob": 31.6,
 "edge": 2.9,
 "conf": 6,
-"created": "2026-12-11T21:56+00:00"
+"created": "2026-12-11T21:56+00:00",
+"score": "2-0",
+"result": "1",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "I1|2026-12-13|Lazio|Roma",
@@ -9453,7 +9465,11 @@
 "pick_prob": 28.8,
 "edge": 8.3,
 "conf": 6,
-"created": "2026-12-11T21:56+00:00"
+"created": "2026-12-11T21:56+00:00",
+"score": "1-3",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "E0|2026-12-13|Coventry|Aston Villa",
@@ -9569,7 +9585,11 @@
 "pick_prob": 32.0,
 "edge": 3.0,
 "conf": 6,
-"created": "2026-12-11T21:56+00:00"
+"created": "2026-12-11T21:56+00:00",
+"score": "2-1",
+"result": "1",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "E0|2026-12-14|Hull|Tottenham",
