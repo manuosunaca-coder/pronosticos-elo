@@ -9703,7 +9703,7 @@
 "pick": "1",
 "pick_odds": 2.45,
 "pick_prob": 42.0,
-"edge": 2.8,
+"edge": 2.5,
 "conf": 6,
 "created": "2026-12-18T18:07+00:00"
 },
@@ -9783,7 +9783,7 @@
 "pick": "1",
 "pick_odds": 2.81,
 "pick_prob": 38.5,
-"edge": 8.1,
+"edge": 7.9,
 "conf": 8,
 "created": "2026-12-18T18:07+00:00"
 },
@@ -9815,8 +9815,8 @@
 "pick": "2",
 "pick_odds": 3.84,
 "pick_prob": 29.9,
-"edge": 14.9,
-"conf": 8,
+"edge": 15.2,
+"conf": 9,
 "created": "2026-12-18T18:07+00:00"
 },
 {
@@ -9831,7 +9831,7 @@
 "pick": "1",
 "pick_odds": 2.89,
 "pick_prob": 35.6,
-"edge": 3.0,
+"edge": 2.3,
 "conf": 6,
 "created": "2026-12-18T18:07+00:00"
 },
@@ -9863,7 +9863,7 @@
 "pick": "1",
 "pick_odds": 5.18,
 "pick_prob": 25.5,
-"edge": 32.1,
+"edge": 30.9,
 "conf": 10,
 "created": "2026-12-18T18:07+00:00"
 },
@@ -9879,8 +9879,8 @@
 "pick": "1",
 "pick_odds": 3.06,
 "pick_prob": 36.2,
-"edge": 10.7,
-"conf": 9,
+"edge": 10.3,
+"conf": 8,
 "created": "2026-12-18T18:07+00:00"
 },
 {
@@ -9911,7 +9911,7 @@
 "pick": "2",
 "pick_odds": 3.01,
 "pick_prob": 36.5,
-"edge": 10.0,
+"edge": 10.2,
 "conf": 8,
 "created": "2026-12-18T18:07+00:00"
 },
@@ -9927,7 +9927,7 @@
 "pick": "1",
 "pick_odds": 2.52,
 "pick_prob": 43.4,
-"edge": 9.4,
+"edge": 9.2,
 "conf": 8,
 "created": "2026-12-18T18:07+00:00"
 },
@@ -9943,7 +9943,7 @@
 "pick": "1",
 "pick_odds": 2.16,
 "pick_prob": 49.1,
-"edge": 6.0,
+"edge": 5.9,
 "conf": 7,
 "created": "2026-12-18T18:07+00:00"
 },
@@ -9959,7 +9959,7 @@
 "pick": "1",
 "pick_odds": 2.32,
 "pick_prob": 45.3,
-"edge": 5.1,
+"edge": 4.6,
 "conf": 7,
 "created": "2026-12-18T18:07+00:00"
 },
@@ -9975,7 +9975,7 @@
 "pick": "1",
 "pick_odds": 2.48,
 "pick_prob": 41.4,
-"edge": 2.7,
+"edge": 2.5,
 "conf": 6,
 "created": "2026-12-18T18:07+00:00"
 },
@@ -10007,7 +10007,7 @@
 "pick": "2",
 "pick_odds": 2.35,
 "pick_prob": 43.9,
-"edge": 3.2,
+"edge": 3.4,
 "conf": 6,
 "created": "2026-12-18T18:07+00:00"
 },
@@ -10023,7 +10023,7 @@
 "pick": "2",
 "pick_odds": 2.29,
 "pick_prob": 44.8,
-"edge": 2.7,
+"edge": 2.3,
 "conf": 6,
 "created": "2026-12-18T18:07+00:00"
 },
@@ -10042,6 +10042,22 @@
 "edge": 13.9,
 "conf": 10,
 "created": "2026-12-18T18:07+00:00"
+},
+{
+"key": "SP1|2026-12-19|Osasuna|Villarreal",
+"date": "2026-12-19",
+"time": "17:30",
+"lg": "SP1",
+"league": "LaLiga",
+"flag": "es",
+"home": "Osasuna",
+"away": "Villarreal",
+"pick": "2",
+"pick_odds": 2.18,
+"pick_prob": 46.6,
+"edge": 1.6,
+"conf": 6,
+"created": "2026-12-19T10:45+00:00"
 },
 {
 "key": "N1|2026-12-19|For Sittard|Sparta Rotterdam",
@@ -10071,7 +10087,7 @@
 "pick": "1",
 "pick_odds": 2.33,
 "pick_prob": 46.7,
-"edge": 8.7,
+"edge": 8.6,
 "conf": 8,
 "created": "2026-12-18T18:07+00:00"
 },
@@ -10119,7 +10135,7 @@
 "pick": "1",
 "pick_odds": 2.22,
 "pick_prob": 46.0,
-"edge": 2.2,
+"edge": 2.0,
 "conf": 6,
 "created": "2026-12-18T18:07+00:00"
 },
@@ -10135,8 +10151,8 @@
 "pick": "1",
 "pick_odds": 1.97,
 "pick_prob": 53.1,
-"edge": 4.5,
-"conf": 7,
+"edge": 4.4,
+"conf": 6,
 "created": "2026-12-18T18:07+00:00"
 },
 {
@@ -10167,7 +10183,7 @@
 "pick": "2",
 "pick_odds": 3.23,
 "pick_prob": 32.7,
-"edge": 5.5,
+"edge": 4.5,
 "conf": 7,
 "created": "2026-12-18T18:07+00:00"
 },
@@ -10183,7 +10199,7 @@
 "pick": "1",
 "pick_odds": 1.44,
 "pick_prob": 71.1,
-"edge": 2.4,
+"edge": 2.5,
 "conf": 6,
 "created": "2026-12-18T18:07+00:00"
 },
@@ -10215,7 +10231,7 @@
 "pick": "2",
 "pick_odds": 3.57,
 "pick_prob": 31.5,
-"edge": 12.4,
+"edge": 11.8,
 "conf": 9,
 "created": "2026-12-18T18:07+00:00"
 },
@@ -10231,7 +10247,7 @@
 "pick": "1",
 "pick_odds": 2.35,
 "pick_prob": 46.6,
-"edge": 9.4,
+"edge": 9.7,
 "conf": 8,
 "created": "2026-12-18T18:07+00:00"
 },
@@ -10247,7 +10263,7 @@
 "pick": "1",
 "pick_odds": 2.55,
 "pick_prob": 40.6,
-"edge": 3.5,
+"edge": 3.3,
 "conf": 6,
 "created": "2026-12-18T18:07+00:00"
 },
