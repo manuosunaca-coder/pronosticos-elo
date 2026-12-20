@@ -10119,7 +10119,7 @@
 "pick": "2",
 "pick_odds": 3.21,
 "pick_prob": 33.3,
-"edge": 6.8,
+"edge": 7.1,
 "conf": 7,
 "created": "2026-12-18T18:07+00:00"
 },
@@ -10135,9 +10135,25 @@
 "pick": "1",
 "pick_odds": 2.22,
 "pick_prob": 46.0,
-"edge": 2.0,
+"edge": 1.9,
 "conf": 6,
 "created": "2026-12-18T18:07+00:00"
+},
+{
+"key": "B1|2026-12-20|Standard|Anderlecht",
+"date": "2026-12-20",
+"time": "12:30",
+"lg": "B1",
+"league": "Pro League",
+"flag": "be",
+"home": "Standard",
+"away": "Anderlecht",
+"pick": "1",
+"pick_odds": 3.17,
+"pick_prob": 32.2,
+"edge": 1.9,
+"conf": 6,
+"created": "2026-12-20T10:48+00:00"
 },
 {
 "key": "T1|2026-12-20|Samsunspor|Gaziantep",
@@ -10156,6 +10172,22 @@
 "created": "2026-12-18T18:07+00:00"
 },
 {
+"key": "E0|2026-12-20|Sunderland|Crystal Palace",
+"date": "2026-12-20",
+"time": "14:00",
+"lg": "E0",
+"league": "Premier League",
+"flag": "gb-eng",
+"home": "Sunderland",
+"away": "Crystal Palace",
+"pick": "1",
+"pick_odds": 2.29,
+"pick_prob": 44.4,
+"edge": 1.6,
+"conf": 6,
+"created": "2026-12-20T10:48+00:00"
+},
+{
 "key": "ROU|2026-12-20|UTA Arad|U. Cluj",
 "date": "2026-12-20",
 "time": "15:00",
@@ -10167,7 +10199,7 @@
 "pick": "2",
 "pick_odds": 2.51,
 "pick_prob": 43.0,
-"edge": 8.0,
+"edge": 8.4,
 "conf": 8,
 "created": "2026-12-18T18:07+00:00"
 },
@@ -10183,7 +10215,7 @@
 "pick": "2",
 "pick_odds": 3.23,
 "pick_prob": 32.7,
-"edge": 4.5,
+"edge": 5.5,
 "conf": 7,
 "created": "2026-12-18T18:07+00:00"
 },
@@ -10231,7 +10263,7 @@
 "pick": "2",
 "pick_odds": 3.57,
 "pick_prob": 31.5,
-"edge": 11.8,
+"edge": 12.6,
 "conf": 9,
 "created": "2026-12-18T18:07+00:00"
 },
@@ -10247,7 +10279,7 @@
 "pick": "1",
 "pick_odds": 2.35,
 "pick_prob": 46.6,
-"edge": 9.7,
+"edge": 9.0,
 "conf": 8,
 "created": "2026-12-18T18:07+00:00"
 },
@@ -10263,7 +10295,7 @@
 "pick": "1",
 "pick_odds": 2.55,
 "pick_prob": 40.6,
-"edge": 3.3,
+"edge": 3.9,
 "conf": 6,
 "created": "2026-12-18T18:07+00:00"
 },
@@ -10279,7 +10311,7 @@
 "pick": "2",
 "pick_odds": 3.65,
 "pick_prob": 32.0,
-"edge": 16.7,
+"edge": 15.9,
 "conf": 10,
 "created": "2026-12-18T18:07+00:00"
 }
