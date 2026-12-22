@@ -9625,7 +9625,11 @@
 "pick_prob": 31.5,
 "edge": 24.9,
 "conf": 10,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "1-0",
+"result": "1",
+"win": true,
+"profit": 2.97
 },
 {
 "key": "ROU|2026-12-18|CFR Cluj|Corvinul",
@@ -9641,7 +9645,11 @@
 "pick_prob": 39.9,
 "edge": 7.3,
 "conf": 7,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "1-1",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "I2|2026-12-18|Verona|Cremonese",
@@ -9657,7 +9665,11 @@
 "pick_prob": 28.7,
 "edge": 16.5,
 "conf": 8,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "2-2",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "D1|2026-12-18|Bayern Munich|Werder Bremen",
@@ -9673,7 +9685,11 @@
 "pick_prob": 76.1,
 "edge": 0.5,
 "conf": 6,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "2-0",
+"result": "1",
+"win": true,
+"profit": 0.32
 },
 {
 "key": "B1|2026-12-18|Antwerp|Oud-Heverlee Leuven",
@@ -9689,7 +9705,11 @@
 "pick_prob": 41.5,
 "edge": 4.1,
 "conf": 6,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "1-0",
+"result": "1",
+"win": true,
+"profit": 1.51
 },
 {
 "key": "JPN|2026-12-19|Chiba|Cerezo Osaka",
@@ -9705,7 +9725,11 @@
 "pick_prob": 42.0,
 "edge": 2.5,
 "conf": 6,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "1-0",
+"result": "1",
+"win": true,
+"profit": 1.45
 },
 {
 "key": "JPN|2026-12-19|Kyoto|Okayama",
@@ -9721,7 +9745,11 @@
 "pick_prob": 43.8,
 "edge": 2.8,
 "conf": 6,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "5-1",
+"result": "1",
+"win": true,
+"profit": 1.35
 },
 {
 "key": "JPN|2026-12-19|V-Varen Nagasaki|Urawa Reds",
@@ -9737,7 +9765,11 @@
 "pick_prob": 29.0,
 "edge": 19.0,
 "conf": 9,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "1-1",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "E3|2026-12-19|Northampton|Exeter",
@@ -9753,7 +9785,11 @@
 "pick_prob": 35.0,
 "edge": 16.5,
 "conf": 10,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "2-2",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "E1|2026-12-19|Watford|Bolton",
@@ -9769,7 +9805,11 @@
 "pick_prob": 39.7,
 "edge": 13.2,
 "conf": 9,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "3-2",
+"result": "1",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "E1|2026-12-19|Birmingham|West Ham",
@@ -9785,7 +9825,11 @@
 "pick_prob": 38.5,
 "edge": 7.9,
 "conf": 8,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "0-2",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "SP1|2026-12-19|Sevilla|Santander",
@@ -9801,7 +9845,11 @@
 "pick_prob": 23.0,
 "edge": 20.2,
 "conf": 9,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "4-0",
+"result": "1",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "SP2|2026-12-19|Sabadell|Las Palmas",
@@ -9817,7 +9865,11 @@
 "pick_prob": 29.9,
 "edge": 15.2,
 "conf": 9,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "2-1",
+"result": "1",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "I2|2026-12-19|Padova|Cesena",
@@ -9833,7 +9885,11 @@
 "pick_prob": 35.6,
 "edge": 2.3,
 "conf": 6,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "2-0",
+"result": "1",
+"win": true,
+"profit": 1.89
 },
 {
 "key": "E3|2026-12-19|Rochdale|Bristol Rvs",
@@ -9849,7 +9905,11 @@
 "pick_prob": 39.9,
 "edge": 31.3,
 "conf": 10,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "1-0",
+"result": "1",
+"win": true,
+"profit": 2.29
 },
 {
 "key": "SC1|2026-12-19|Stenhousemuir|Inverness C",
@@ -9865,7 +9925,11 @@
 "pick_prob": 25.5,
 "edge": 30.9,
 "conf": 10,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "2-1",
+"result": "1",
+"win": true,
+"profit": 4.18
 },
 {
 "key": "E1|2026-12-19|Norwich|Wolves",
@@ -9881,7 +9945,11 @@
 "pick_prob": 36.2,
 "edge": 10.3,
 "conf": 8,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "3-1",
+"result": "1",
+"win": true,
+"profit": 2.06
 },
 {
 "key": "E3|2026-12-19|Walsall|Shrewsbury",
@@ -9897,7 +9965,11 @@
 "pick_prob": 55.9,
 "edge": 6.3,
 "conf": 8,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "1-2",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "SC0|2026-12-19|St Mirren|Falkirk",
@@ -9913,7 +9985,11 @@
 "pick_prob": 36.5,
 "edge": 10.2,
 "conf": 8,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "2-2",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "SC2|2026-12-19|Queen of Sth|Peterhead",
@@ -9929,7 +10005,11 @@
 "pick_prob": 43.4,
 "edge": 9.2,
 "conf": 8,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "1-4",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "E2|2026-12-19|Wigan|Peterboro",
@@ -9945,7 +10025,11 @@
 "pick_prob": 49.1,
 "edge": 5.9,
 "conf": 7,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "1-1",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "SC3|2026-12-19|Forfar|Dumbarton",
@@ -9961,7 +10045,11 @@
 "pick_prob": 45.3,
 "edge": 4.6,
 "conf": 7,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "1-3",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "E2|2026-12-19|Reading|Leicester",
@@ -9977,7 +10065,11 @@
 "pick_prob": 41.4,
 "edge": 2.5,
 "conf": 6,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "2-1",
+"result": "1",
+"win": true,
+"profit": 1.48
 },
 {
 "key": "E3|2026-12-19|Swindon|Tranmere",
@@ -9993,7 +10085,11 @@
 "pick_prob": 38.3,
 "edge": 2.2,
 "conf": 6,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "1-1",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "G1|2026-12-19|Volos NFC|Levadeiakos",
@@ -10009,7 +10105,11 @@
 "pick_prob": 43.9,
 "edge": 3.4,
 "conf": 6,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "2-2",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "SC3|2026-12-19|Kelty Hearts|Clyde",
@@ -10025,7 +10125,11 @@
 "pick_prob": 44.8,
 "edge": 2.3,
 "conf": 6,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "0-5",
+"result": "2",
+"win": true,
+"profit": 1.29
 },
 {
 "key": "D1|2026-12-19|RB Leipzig|Dortmund",
@@ -10041,7 +10145,11 @@
 "pick_prob": 36.4,
 "edge": 13.9,
 "conf": 10,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "2-0",
+"result": "1",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "SP1|2026-12-19|Osasuna|Villarreal",
@@ -10057,7 +10165,11 @@
 "pick_prob": 46.6,
 "edge": 1.6,
 "conf": 6,
-"created": "2026-12-19T10:45+00:00"
+"created": "2026-12-19T10:45+00:00",
+"score": "1-3",
+"result": "2",
+"win": true,
+"profit": 1.18
 },
 {
 "key": "N1|2026-12-19|For Sittard|Sparta Rotterdam",
@@ -10073,7 +10185,11 @@
 "pick_prob": 43.6,
 "edge": 10.8,
 "conf": 9,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "1-2",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "B1|2026-12-19|Lommel SK|RAAL La Louviere",
@@ -10089,7 +10205,11 @@
 "pick_prob": 46.7,
 "edge": 8.6,
 "conf": 8,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "3-3",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "SP2|2026-12-19|Almeria|Valladolid",
@@ -10105,7 +10225,11 @@
 "pick_prob": 57.9,
 "edge": 3.7,
 "conf": 7,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "1-3",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "I1|2026-12-20|Fiorentina|Bologna",
@@ -10121,7 +10245,11 @@
 "pick_prob": 33.3,
 "edge": 7.1,
 "conf": 7,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "1-3",
+"result": "2",
+"win": true,
+"profit": 2.21
 },
 {
 "key": "D2|2026-12-20|Darmstadt|Greuther Furth",
@@ -10137,7 +10265,11 @@
 "pick_prob": 46.0,
 "edge": 1.9,
 "conf": 6,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "2-0",
+"result": "1",
+"win": true,
+"profit": 1.22
 },
 {
 "key": "B1|2026-12-20|Standard|Anderlecht",
@@ -10153,7 +10285,11 @@
 "pick_prob": 32.2,
 "edge": 1.9,
 "conf": 6,
-"created": "2026-12-20T10:48+00:00"
+"created": "2026-12-20T10:48+00:00",
+"score": "0-2",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "T1|2026-12-20|Samsunspor|Gaziantep",
@@ -10169,7 +10305,11 @@
 "pick_prob": 53.1,
 "edge": 4.4,
 "conf": 6,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "1-1",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "E0|2026-12-20|Sunderland|Crystal Palace",
@@ -10185,7 +10325,11 @@
 "pick_prob": 44.4,
 "edge": 1.6,
 "conf": 6,
-"created": "2026-12-20T10:48+00:00"
+"created": "2026-12-20T10:48+00:00",
+"score": "2-2",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "ROU|2026-12-20|UTA Arad|U. Cluj",
@@ -10201,7 +10345,11 @@
 "pick_prob": 43.0,
 "edge": 8.4,
 "conf": 8,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "2-3",
+"result": "2",
+"win": true,
+"profit": 1.51
 },
 {
 "key": "SP2|2026-12-20|Tenerife|Oviedo",
@@ -10217,7 +10365,11 @@
 "pick_prob": 32.7,
 "edge": 5.5,
 "conf": 7,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "0-0",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "I2|2026-12-20|Palermo|Virtus Entella",
@@ -10233,7 +10385,11 @@
 "pick_prob": 71.1,
 "edge": 2.5,
 "conf": 6,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "5-0",
+"result": "1",
+"win": true,
+"profit": 0.44
 },
 {
 "key": "I1|2026-12-20|Genoa|Udinese",
@@ -10249,7 +10405,11 @@
 "pick_prob": 44.8,
 "edge": 1.7,
 "conf": 6,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "0-2",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "P1|2026-12-20|Estrela|Maritimo",
@@ -10265,7 +10425,11 @@
 "pick_prob": 31.5,
 "edge": 12.6,
 "conf": 9,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "1-1",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "P1|2026-12-20|Santa Clara|Guimaraes",
@@ -10281,7 +10445,11 @@
 "pick_prob": 46.6,
 "edge": 9.0,
 "conf": 8,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "1-1",
+"result": "X",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "SP2|2026-12-21|Celta B|Eldense",
@@ -10297,7 +10465,11 @@
 "pick_prob": 40.6,
 "edge": 3.7,
 "conf": 6,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "1-3",
+"result": "2",
+"win": false,
+"profit": -1.0
 },
 {
 "key": "SP1|2026-12-21|Ath Bilbao|Betis",
@@ -10313,6 +10485,10 @@
 "pick_prob": 32.0,
 "edge": 16.9,
 "conf": 10,
-"created": "2026-12-18T18:07+00:00"
+"created": "2026-12-18T18:07+00:00",
+"score": "2-1",
+"result": "1",
+"win": false,
+"profit": -1.0
 }
 ]
